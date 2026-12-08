@@ -1,0 +1,7 @@
+/*App.css is used for Component Styling*/
+
+.hello{
+    font-size: 50px;
+    text-align: center;
+    color: pink;
+}
